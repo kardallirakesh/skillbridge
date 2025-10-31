@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge - Your Path to Certification and Career</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and modern colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#10b981', // Emerald green
+                        'secondary': '#1f2937', // Dark slate/gray
+                        'accent': '#60a5fa', // Blue for links
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional polish */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .cta-button {
+            transition: background-color 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #059669; /* Darker emerald */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-secondary">
+
+    <!-- Navigation Bar -->
+    <header class="shadow-md bg-white sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="text-2xl font-bold text-primary">
+                Skill<span class="text-secondary">Bridge</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-secondary hover:text-primary transition duration-150">Home</a>
+                <a href="#courses" class="text-secondary hover:text-primary transition duration-150">Courses</a>
+                <a href="#aimentor" class="text-secondary hover:text-primary transition duration-150">AI Mentor</a>
+                <a href="#impact" class="text-secondary hover:text-primary transition duration-150">Impact</a>
+                <a href="#contact" class="text-secondary hover:text-primary transition duration-150">Contact</a>
+            </nav>
+            
+            <!-- CTA Button -->
+            <a href="#enroll" class="hidden md:block bg-primary text-white px-4 py-2 rounded-full font-semibold text-sm cta-button">
+                Enroll Now
+            </a>
+
+            <!-- Mobile Menu Button (Placeholder for JS functionality, styled for visibility) -->
+            <button class="md:hidden text-secondary hover:text-primary focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-white py-20 sm:py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center">
+            <!-- Text Content -->
+            <div class="lg:w-1/2 lg:pr-12 text-center lg:text-left mb-10 lg:mb-0">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-secondary">
+                    Bridge the Gap. Own Your Future.
+                </h1>
+                <p class="mt-4 text-lg text-gray-600">
+                    SkillBridge, a Wadhwani Foundation venture, delivers **industry-relevant certifications** and essential skills to empower young adults for immediate career success.
+                </p>
+                <div class="mt-8 flex justify-center lg:justify-start space-x-4">
+                    <a href="#courses" class="bg-primary text-white text-lg font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl cta-button">
+                        Explore Certifications
+                    </a>
+                    <a href="#impact" class="bg-white border border-secondary text-secondary text-lg font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition duration-150">
+                        See Our Impact
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image/Visual Placeholder -->
+            <div class="lg:w-1/2">
+                <div class="w-full h-72 lg:h-96 bg-gray-200 rounded-2xl shadow-2xl flex items-center justify-center p-8">
+                    <!-- Placeholder for an image depicting learning/technology/growth -->
+                    <svg class="w-24 h-24 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <span class="ml-4 text-xl font-medium text-gray-700">Skilling Success</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition / Key Features Section -->
+    <section id="features" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-12">
+                Why SkillBridge is Your Best Investment
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Feature 1: Industry Certification -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-primary">
+                    <div class="text-primary mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Globally Recognized Certification</h3>
+                    <p class="text-gray-600">
+                        Earn certifications backed by the Wadhwani Foundation, giving your profile immediate credibility with top employers.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Job Readiness Focus -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-accent">
+                    <div class="text-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.58 23.58 0 0112 15c-3.18 0-6.23-.97-8.755-2.245M9 16V9a2 2 0 00-2-2m2 7a2 2 0 002 2m0 0V9a2 2 0 012-2m0 7a2 2 0 012 2m0 0V9a2 2 0 00-2-2"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Industry-Aligned Curriculum</h3>
+                    <p class="text-gray-600">
+                        Our modules are designed in collaboration with industry experts to ensure you learn the most in-demand, practical skills.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Mentorship & Support -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-primary">
+                    <div class="text-primary mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2a3 3 0 015.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M9 13a3 3 0 100-6 3 3 0 000 6zm12 6a2 2 0 100-4 2 2 0 000 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Personalized Mentorship</h3>
+                    <p class="text-gray-600">
+                        Get direct guidance from experienced professionals to help you navigate your learning path and career choices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Preview Section -->
+    <section id="courses" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4">
+                Our Popular Skill Tracks
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
+                Select a track that aligns with your ambition and get certified in cutting-edge domains.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Course Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-accent/20 text-accent text-xs font-medium px-3 py-1 rounded-full mb-3">Tech Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Data Analytics Fundamentals</h4>
+                        <p class="text-gray-600 text-sm">
+                            Mastering data interpretation, visualization, and reporting with industry tools.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-primary/20 text-primary text-xs font-medium px-3 py-1 rounded-full mb-3">Business Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Digital Marketing Strategy</h4>
+                        <p class="text-gray-600 text-sm">
+                            Developing compelling online campaigns, SEO, and social media engagement.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-secondary/20 text-secondary text-xs font-medium px-3 py-1 rounded-full mb-3">Soft Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Professional Communication</h4>
+                        <p class="text-gray-600 text-sm">
+                            Enhancing teamwork, presentation, and workplace etiquette skills.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-accent/20 text-accent text-xs font-medium px-3 py-1 rounded-full mb-3">Future Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Cloud Computing Essentials</h4>
+                        <p class="text-gray-600 text-sm">
+                            Introduction to scalable infrastructure and basic cloud service models (IaaS, PaaS).
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="bg-secondary text-white text-lg font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-gray-700 transition duration-150">
+                    See All 15+ Certifications
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Career Mentor Section (NEW GEMINI FEATURE) -->
+    <section id="aimentor" class="py-20 bg-primary/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4 flex items-center justify-center">
+                <span class="mr-3">SkillBridge AI Career Mentor</span> ✨
+            </h2>
+            <p class="text-center text-lg text-gray-700 mb-8">
+                Uncertain about your path? Get personalized course recommendations and practice interview questions generated instantly by the Gemini AI model.
+            </p>
+
+            <div class="bg-white p-8 rounded-2xl shadow-2xl border-t-4 border-primary">
+                <label for="jobRoleInput" class="block text-xl font-semibold text-secondary mb-3">
+                    Enter Your Desired Entry-Level Job Role:
+                </label>
+                <input type="text" id="jobRoleInput" placeholder="e.g., Junior Web Developer, Social Media Intern, Accounting Assistant"
+                       class="w-full p-4 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary text-lg" />
+                
+                <button id="aiSubmitButton" onclick="generateCareerGuidance()"
+                        class="mt-6 w-full bg-accent text-white text-xl font-bold px-8 py-3 rounded-full shadow-lg hover:bg-blue-600 transition duration-300 flex items-center justify-center">
+                    Get My Personalized Roadmap & Questions
+                </button>
+                
+                <div id="careerResult" class="mt-6 min-h-20">
+                    <!-- Results from Gemini API will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact/Testimonial Section -->
+    <section id="impact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4">
+                Success Stories
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
+                Hear directly from the young professionals who launched their careers with SkillBridge certifications.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-l-4 border-primary">
+                    <p class="italic text-gray-700 mb-4">
+                        "The Digital Marketing certification from SkillBridge was a game-changer. I was hired within two months of completion. The practical, project-based learning prepared me perfectly for my role."
+                    </p>
+                    <div class="font-semibold text-secondary">- Ayesha K., Marketing Analyst</div>
+                    <div class="text-sm text-gray-500">Certified: Digital Marketing Strategy</div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-l-4 border-accent">
+                    <p class="italic text-gray-700 mb-4">
+                        "I went from a college student with no job experience to a Data Associate at a major tech firm, thanks to the Data Analytics track. The support from the mentors was invaluable."
+                    </p>
+                    <div class="font-semibold text-secondary">- Rohit S., Data Associate</div>
+                    <div class="text-sm text-gray-500">Certified: Data Analytics Fundamentals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section (Enroll) -->
+    <section id="enroll" class="bg-secondary py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+                Ready to Start Your High-Demand Career?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Enroll today and join the thousands of young adults building their future with SkillBridge.
+            </p>
+            <a href="#" class="bg-primary text-secondary text-xl font-bold px-10 py-4 rounded-full shadow-2xl hover:bg-white/90 transition duration-300">
+                Register for Free Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Logo/Mission -->
+            <div>
+                <h5 class="text-xl font-bold text-primary mb-3">SkillBridge</h5>
+                <p class="text-sm text-gray-400">
+                    A Wadhwani Foundation Initiative. Empowering youth through skill development and globally recognized certification.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Quick Links</h5>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#home" class="hover:text-primary">Our Mission</a></li>
+                    <li><a href="#courses" class="hover:text-primary">Course Catalog</a></li>
+                    <li><a href="#impact" class="hover:text-primary">Student Stories</a></li>
+                    <li><a href="#" class="hover:text-primary">Terms of Use</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Get in Touch</h5>
+                <p class="text-sm text-gray-400 space-y-2">
+                    <span>Email: support@skillbridge.org</span><br>
+                    <span>Phone: +91 98765 43210</span><br>
+                    <span>Office: [Wadhwani Foundation HQ Address Placeholder]</span>
+                </p>
+            </div>
+
+            <!-- Social Media -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Connect</h5>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-150">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.13-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.793 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-150">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.791-1.574 2.153-2.72-.95.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.056-10.155-4.881-.433.74-.66 1.628-.66 2.56 0 1.781.932 3.354 2.346 4.279-.861-.023-1.666-.25-2.344-.647v.074c0 3.18 2.26 5.834 5.247 6.438-.471.129-.96.195-1.458.195-.36 0-.71-.03-1.049-.098.816 2.62 3.174 4.54 5.92 4.582-2.228 1.759-5.033 2.812-8.083 2.812-.53 0-1.053-.038-1.566-.092 3.05 1.85 6.691 2.943 10.493 2.943 12.553 0 16.356-10.447 16.356-19.554 0-.594-.012-1.18-.035-1.764 1.144-.823 2.13-1.841 2.927-3.042z"/></svg>
+                    </a>
+                    <!-- Add more social icons here (e.g., YouTube, Instagram) -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+            &copy; <span id="current-year"></span> SkillBridge, A Wadhwani Foundation Initiative. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script type="module">
+        // Standard Firebase Setup (required for any API usage in this environment)
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        
+        // Global variables provided by the environment
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let auth;
+        let app;
+
+        // Function to initialize Firebase and sign in
+        async function initializeFirebase() {
+            if (!firebaseConfig) {
+                console.error("Firebase config is missing.");
+                return;
+            }
+
+            try {
+                app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+                console.log("Firebase Auth initialized successfully.");
+
+            } catch (error) {
+                console.error("Firebase initialization failed:", error);
+            }
+        }
+
+        // --- GEMINI API LOGIC ---
+        const GEMINI_MODEL = 'gemini-2.5-flash-preview-09-2025';
+        const API_KEY = ""; // Provided by the environment
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${API_KEY}`;
+        
+        /**
+         * Generic function to call the Gemini API with exponential backoff for retries.
+         */
+        async function callGeminiApi(payload) {
+            const maxRetries = 5;
+            const baseDelay = 1000;
+
+            for (let attempt = 0; attempt < maxRetries; attempt++) {
+                try {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.status === 429 && attempt < maxRetries - 1) {
+                        const delay = baseDelay * Math.pow(2, attempt) + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue; // Retry
+                    }
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    return await response.json();
+
+                } catch (error) {
+                    // Do not log retries, only the final failure
+                    if (attempt === maxRetries - 1) throw error; 
+                    const delay = baseDelay * Math.pow(2, attempt) + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        }
+
+        window.generateCareerGuidance = async function() {
+            const jobRole = document.getElementById('jobRoleInput').value.trim();
+            const resultDiv = document.getElementById('careerResult');
+            const submitButton = document.getElementById('aiSubmitButton');
+
+            if (!jobRole) {
+                resultDiv.innerHTML = '<p class="text-red-500 mt-4">Please enter a desired job role to receive guidance.</p>';
+                return;
+            }
+
+            // Display loading state
+            resultDiv.innerHTML = `
+                <div class="flex items-center justify-center space-x-2 mt-6">
+                    <svg class="animate-spin h-5 w-5 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    <span class="text-secondary font-medium">Generating Personalized Career Guidance...</span>
+                </div>
+            `;
+            submitButton.disabled = true;
+
+            const systemPrompt = `You are a personalized vocational career advisor for young adults working for SkillBridge. Your role is to provide specific, actionable guidance based on a user's desired entry-level job role.
+            
+            The official SkillBridge courses are: "Data Analytics Fundamentals", "Digital Marketing Strategy", "Professional Communication", and "Cloud Computing Essentials".
+            
+            Given the user's desired role, generate a JSON object with two fields:
+            1. "course_recommendation": The single, most relevant SkillBridge course (or combination of two) from the list above. Format the response clearly.
+            2. "interview_questions": An array of exactly 3 common, foundational entry-level interview questions for the specified role.`;
+
+            const userQuery = `My desired entry-level job role is: ${jobRole}. Provide the recommendation and interview questions.`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: {
+                    parts: [{ text: systemPrompt }]
+                },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "course_recommendation": { "type": "STRING" },
+                            "interview_questions": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            }
+                        },
+                        "propertyOrdering": ["course_recommendation", "interview_questions"]
+                    }
+                }
+            };
+
+            try {
+                const data = await callGeminiApi(payload);
+                const jsonText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (!jsonText) {
+                    throw new Error("Received an empty response from the API.");
+                }
+
+                const result = JSON.parse(jsonText);
+
+                let html = `
+                    <div class="bg-white p-6 rounded-xl shadow-inner border border-primary/30 mt-6">
+                        <h3 class="text-2xl font-bold text-secondary mb-4">Your SkillBridge Career Roadmap for: <span class="text-accent">${jobRole}</span></h3>
+                        
+                        <div class="mb-5">
+                            <p class="text-lg font-semibold text-primary mb-2">🎓 Recommended SkillBridge Certification Track:</p>
+                            <div class="p-3 bg-primary/10 rounded-lg border-l-4 border-primary">
+                                <p class="text-xl font-medium text-secondary">${result.course_recommendation}</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-lg font-semibold text-primary mb-2">🗣️ Practice Interview Questions:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                ${result.interview_questions.map((q, index) => `<li class="ml-4">${index + 1}. ${q}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+                resultDiv.innerHTML = html;
+
+            } catch (error) {
+                console.error("Error processing career guidance:", error);
+                resultDiv.innerHTML = '<p class="text-red-500 mt-4">Sorry, the AI mentor is currently unavailable. Please try again later.</p>';
+            } finally {
+                submitButton.disabled = false;
+            }
+        }
+        // --- END GEMINI API LOGIC ---
+
+
+        // Initialize Firebase and standard UI scripts on load
+        window.onload = function() {
+            // 1. Initialize Firebase Auth
+            initializeFirebase(); 
+
+            // 2. Set the current year dynamically in the footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 3. Simple script for smooth scrolling to anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // The AI feature is now linked to the button with the ID 'aiSubmitButton'
+        };
+
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge - Your Path to Certification and Career</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and modern colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#10b981', // Emerald green
+                        'secondary': '#1f2937', // Dark slate/gray
+                        'accent': '#60a5fa', // Blue for links
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional polish */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .cta-button {
+            transition: background-color 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #059669; /* Darker emerald */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-secondary">
+
+    <!-- Navigation Bar -->
+    <header class="shadow-md bg-white sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="text-2xl font-bold text-primary">
+                Skill<span class="text-secondary">Bridge</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-secondary hover:text-primary transition duration-150">Home</a>
+                <a href="#courses" class="text-secondary hover:text-primary transition duration-150">Courses</a>
+                <a href="#aimentor" class="text-secondary hover:text-primary transition duration-150">AI Mentor</a>
+                <a href="#impact" class="text-secondary hover:text-primary transition duration-150">Impact</a>
+                <a href="#contact" class="text-secondary hover:text-primary transition duration-150">Contact</a>
+            </nav>
+            
+            <!-- CTA Button -->
+            <a href="#enroll" class="hidden md:block bg-primary text-white px-4 py-2 rounded-full font-semibold text-sm cta-button">
+                Enroll Now
+            </a>
+
+            <!-- Mobile Menu Button (Placeholder for JS functionality, styled for visibility) -->
+            <button class="md:hidden text-secondary hover:text-primary focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-white py-20 sm:py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center">
+            <!-- Text Content -->
+            <div class="lg:w-1/2 lg:pr-12 text-center lg:text-left mb-10 lg:mb-0">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-secondary">
+                    Bridge the Gap. Own Your Future.
+                </h1>
+                <p class="mt-4 text-lg text-gray-600">
+                    SkillBridge, a Wadhwani Foundation venture, delivers **industry-relevant certifications** and essential skills to empower young adults for immediate career success.
+                </p>
+                <div class="mt-8 flex justify-center lg:justify-start space-x-4">
+                    <a href="#courses" class="bg-primary text-white text-lg font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl cta-button">
+                        Explore Certifications
+                    </a>
+                    <a href="#impact" class="bg-white border border-secondary text-secondary text-lg font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition duration-150">
+                        See Our Impact
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image/Visual Placeholder -->
+            <div class="lg:w-1/2">
+                <div class="w-full h-72 lg:h-96 bg-gray-200 rounded-2xl shadow-2xl flex items-center justify-center p-8">
+                    <!-- Placeholder for an image depicting learning/technology/growth -->
+                    <svg class="w-24 h-24 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <span class="ml-4 text-xl font-medium text-gray-700">Skilling Success</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition / Key Features Section -->
+    <section id="features" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-12">
+                Why SkillBridge is Your Best Investment
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Feature 1: Industry Certification -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-primary">
+                    <div class="text-primary mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Globally Recognized Certification</h3>
+                    <p class="text-gray-600">
+                        Earn certifications backed by the Wadhwani Foundation, giving your profile immediate credibility with top employers.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Job Readiness Focus -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-accent">
+                    <div class="text-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.58 23.58 0 0112 15c-3.18 0-6.23-.97-8.755-2.245M9 16V9a2 2 0 00-2-2m2 7a2 2 0 002 2m0 0V9a2 2 0 012-2m0 7a2 2 0 012 2m0 0V9a2 2 0 00-2-2"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Industry-Aligned Curriculum</h3>
+                    <p class="text-gray-600">
+                        Our modules are designed in collaboration with industry experts to ensure you learn the most in-demand, practical skills.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Mentorship & Support -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover border-t-4 border-primary">
+                    <div class="text-primary mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2a3 3 0 015.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M9 13a3 3 0 100-6 3 3 0 000 6zm12 6a2 2 0 100-4 2 2 0 000 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-2">Personalized Mentorship</h3>
+                    <p class="text-gray-600">
+                        Get direct guidance from experienced professionals to help you navigate your learning path and career choices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Preview Section -->
+    <section id="courses" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4">
+                Our Popular Skill Tracks
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
+                Select a track that aligns with your ambition and get certified in cutting-edge domains.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Course Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-accent/20 text-accent text-xs font-medium px-3 py-1 rounded-full mb-3">Tech Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Data Analytics Fundamentals</h4>
+                        <p class="text-gray-600 text-sm">
+                            Mastering data interpretation, visualization, and reporting with industry tools.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-primary/20 text-primary text-xs font-medium px-3 py-1 rounded-full mb-3">Business Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Digital Marketing Strategy</h4>
+                        <p class="text-gray-600 text-sm">
+                            Developing compelling online campaigns, SEO, and social media engagement.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-secondary/20 text-secondary text-xs font-medium px-3 py-1 rounded-full mb-3">Soft Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Professional Communication</h4>
+                        <p class="text-gray-600 text-sm">
+                            Enhancing teamwork, presentation, and workplace etiquette skills.
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6">
+                        <span class="inline-block bg-accent/20 text-accent text-xs font-medium px-3 py-1 rounded-full mb-3">Future Skill</span>
+                        <h4 class="text-xl font-bold text-secondary mb-2">Cloud Computing Essentials</h4>
+                        <p class="text-gray-600 text-sm">
+                            Introduction to scalable infrastructure and basic cloud service models (IaaS, PaaS).
+                        </p>
+                        <a href="#" class="mt-4 text-primary font-semibold block hover:underline">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="bg-secondary text-white text-lg font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-gray-700 transition duration-150">
+                    See All 15+ Certifications
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Career Mentor Section (NEW GEMINI FEATURE) -->
+    <section id="aimentor" class="py-20 bg-primary/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4 flex items-center justify-center">
+                <span class="mr-3">SkillBridge AI Career Mentor</span> ✨
+            </h2>
+            <p class="text-center text-lg text-gray-700 mb-8">
+                Uncertain about your path? Get personalized course recommendations and practice interview questions generated instantly by the Gemini AI model.
+            </p>
+
+            <div class="bg-white p-8 rounded-2xl shadow-2xl border-t-4 border-primary">
+                <label for="jobRoleInput" class="block text-xl font-semibold text-secondary mb-3">
+                    Enter Your Desired Entry-Level Job Role:
+                </label>
+                <input type="text" id="jobRoleInput" placeholder="e.g., Junior Web Developer, Social Media Intern, Accounting Assistant"
+                       class="w-full p-4 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary text-lg" />
+                
+                <button id="aiSubmitButton" onclick="generateCareerGuidance()"
+                        class="mt-6 w-full bg-accent text-white text-xl font-bold px-8 py-3 rounded-full shadow-lg hover:bg-blue-600 transition duration-300 flex items-center justify-center">
+                    Get My Personalized Roadmap & Questions
+                </button>
+                
+                <div id="careerResult" class="mt-6 min-h-20">
+                    <!-- Results from Gemini API will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact/Testimonial Section -->
+    <section id="impact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-secondary mb-4">
+                Success Stories
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
+                Hear directly from the young professionals who launched their careers with SkillBridge certifications.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-l-4 border-primary">
+                    <p class="italic text-gray-700 mb-4">
+                        "The Digital Marketing certification from SkillBridge was a game-changer. I was hired within two months of completion. The practical, project-based learning prepared me perfectly for my role."
+                    </p>
+                    <div class="font-semibold text-secondary">- Ayesha K., Marketing Analyst</div>
+                    <div class="text-sm text-gray-500">Certified: Digital Marketing Strategy</div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-l-4 border-accent">
+                    <p class="italic text-gray-700 mb-4">
+                        "I went from a college student with no job experience to a Data Associate at a major tech firm, thanks to the Data Analytics track. The support from the mentors was invaluable."
+                    </p>
+                    <div class="font-semibold text-secondary">- Rohit S., Data Associate</div>
+                    <div class="text-sm text-gray-500">Certified: Data Analytics Fundamentals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section (Enroll) -->
+    <section id="enroll" class="bg-secondary py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+                Ready to Start Your High-Demand Career?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Enroll today and join the thousands of young adults building their future with SkillBridge.
+            </p>
+            <a href="#" class="bg-primary text-secondary text-xl font-bold px-10 py-4 rounded-full shadow-2xl hover:bg-white/90 transition duration-300">
+                Register for Free Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Logo/Mission -->
+            <div>
+                <h5 class="text-xl font-bold text-primary mb-3">SkillBridge</h5>
+                <p class="text-sm text-gray-400">
+                    A Wadhwani Foundation Initiative. Empowering youth through skill development and globally recognized certification.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Quick Links</h5>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#home" class="hover:text-primary">Our Mission</a></li>
+                    <li><a href="#courses" class="hover:text-primary">Course Catalog</a></li>
+                    <li><a href="#impact" class="hover:text-primary">Student Stories</a></li>
+                    <li><a href="#" class="hover:text-primary">Terms of Use</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Get in Touch</h5>
+                <p class="text-sm text-gray-400 space-y-2">
+                    <span>Email: support@skillbridge.org</span><br>
+                    <span>Phone: +91 98765 43210</span><br>
+                    <span>Office: [Wadhwani Foundation HQ Address Placeholder]</span>
+                </p>
+            </div>
+
+            <!-- Social Media -->
+            <div>
+                <h5 class="text-lg font-semibold mb-3">Connect</h5>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-150">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.13-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.793 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-accent transition duration-150">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.791-1.574 2.153-2.72-.95.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.056-10.155-4.881-.433.74-.66 1.628-.66 2.56 0 1.781.932 3.354 2.346 4.279-.861-.023-1.666-.25-2.344-.647v.074c0 3.18 2.26 5.834 5.247 6.438-.471.129-.96.195-1.458.195-.36 0-.71-.03-1.049-.098.816 2.62 3.174 4.54 5.92 4.582-2.228 1.759-5.033 2.812-8.083 2.812-.53 0-1.053-.038-1.566-.092 3.05 1.85 6.691 2.943 10.493 2.943 12.553 0 16.356-10.447 16.356-19.554 0-.594-.012-1.18-.035-1.764 1.144-.823 2.13-1.841 2.927-3.042z"/></svg>
+                    </a>
+                    <!-- Add more social icons here (e.g., YouTube, Instagram) -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+            &copy; <span id="current-year"></span> SkillBridge, A Wadhwani Foundation Initiative. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script type="module">
+        // Standard Firebase Setup (required for any API usage in this environment)
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        
+        // Global variables provided by the environment
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let auth;
+        let app;
+
+        // Function to initialize Firebase and sign in
+        async function initializeFirebase() {
+            if (!firebaseConfig) {
+                console.error("Firebase config is missing.");
+                return;
+            }
+
+            try {
+                app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+                console.log("Firebase Auth initialized successfully.");
+
+            } catch (error) {
+                console.error("Firebase initialization failed:", error);
+            }
+        }
+
+        // --- GEMINI API LOGIC ---
+        const GEMINI_MODEL = 'gemini-2.5-flash-preview-09-2025';
+        const API_KEY = ""; // Provided by the environment
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${API_KEY}`;
+        
+        /**
+         * Generic function to call the Gemini API with exponential backoff for retries.
+         */
+        async function callGeminiApi(payload) {
+            const maxRetries = 5;
+            const baseDelay = 1000;
+
+            for (let attempt = 0; attempt < maxRetries; attempt++) {
+                try {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.status === 429 && attempt < maxRetries - 1) {
+                        const delay = baseDelay * Math.pow(2, attempt) + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue; // Retry
+                    }
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    return await response.json();
+
+                } catch (error) {
+                    // Do not log retries, only the final failure
+                    if (attempt === maxRetries - 1) throw error; 
+                    const delay = baseDelay * Math.pow(2, attempt) + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        }
+
+        window.generateCareerGuidance = async function() {
+            const jobRole = document.getElementById('jobRoleInput').value.trim();
+            const resultDiv = document.getElementById('careerResult');
+            const submitButton = document.getElementById('aiSubmitButton');
+
+            if (!jobRole) {
+                resultDiv.innerHTML = '<p class="text-red-500 mt-4">Please enter a desired job role to receive guidance.</p>';
+                return;
+            }
+
+            // Display loading state
+            resultDiv.innerHTML = `
+                <div class="flex items-center justify-center space-x-2 mt-6">
+                    <svg class="animate-spin h-5 w-5 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    <span class="text-secondary font-medium">Generating Personalized Career Guidance...</span>
+                </div>
+            `;
+            submitButton.disabled = true;
+
+            const systemPrompt = `You are a personalized vocational career advisor for young adults working for SkillBridge. Your role is to provide specific, actionable guidance based on a user's desired entry-level job role.
+            
+            The official SkillBridge courses are: "Data Analytics Fundamentals", "Digital Marketing Strategy", "Professional Communication", and "Cloud Computing Essentials".
+            
+            Given the user's desired role, generate a JSON object with two fields:
+            1. "course_recommendation": The single, most relevant SkillBridge course (or combination of two) from the list above. Format the response clearly.
+            2. "interview_questions": An array of exactly 3 common, foundational entry-level interview questions for the specified role.`;
+
+            const userQuery = `My desired entry-level job role is: ${jobRole}. Provide the recommendation and interview questions.`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: {
+                    parts: [{ text: systemPrompt }]
+                },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "course_recommendation": { "type": "STRING" },
+                            "interview_questions": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            }
+                        },
+                        "propertyOrdering": ["course_recommendation", "interview_questions"]
+                    }
+                }
+            };
+
+            try {
+                const data = await callGeminiApi(payload);
+                const jsonText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (!jsonText) {
+                    throw new Error("Received an empty response from the API.");
+                }
+
+                const result = JSON.parse(jsonText);
+
+                let html = `
+                    <div class="bg-white p-6 rounded-xl shadow-inner border border-primary/30 mt-6">
+                        <h3 class="text-2xl font-bold text-secondary mb-4">Your SkillBridge Career Roadmap for: <span class="text-accent">${jobRole}</span></h3>
+                        
+                        <div class="mb-5">
+                            <p class="text-lg font-semibold text-primary mb-2">🎓 Recommended SkillBridge Certification Track:</p>
+                            <div class="p-3 bg-primary/10 rounded-lg border-l-4 border-primary">
+                                <p class="text-xl font-medium text-secondary">${result.course_recommendation}</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-lg font-semibold text-primary mb-2">🗣️ Practice Interview Questions:</p>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                ${result.interview_questions.map((q, index) => `<li class="ml-4">${index + 1}. ${q}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+                resultDiv.innerHTML = html;
+
+            } catch (error) {
+                console.error("Error processing career guidance:", error);
+                resultDiv.innerHTML = '<p class="text-red-500 mt-4">Sorry, the AI mentor is currently unavailable. Please try again later.</p>';
+            } finally {
+                submitButton.disabled = false;
+            }
+        }
+        // --- END GEMINI API LOGIC ---
+
+
+        // Initialize Firebase and standard UI scripts on load
+        window.onload = function() {
+            // 1. Initialize Firebase Auth
+            initializeFirebase(); 
+
+            // 2. Set the current year dynamically in the footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 3. Simple script for smooth scrolling to anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // The AI feature is now linked to the button with the ID 'aiSubmitButton'
+        };
+
+    </script>
+</body>
+</html>
